@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050810" />
+    <title>ФИО</title>
+
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page minimal">
+      <div class="hello">
+        <div class="helloTitle">Добро пожаловать</div>
+      </div>
+
+      <form id="fioForm" class="form minimal" novalidate>
+        <label class="field minimal">
+          <span class="label minimal">ФИО</span>
+          <input
+            id="fioInput"
+            name="fio"
+            inputmode="text"
+            autocomplete="name"
+            placeholder="Например: Иванов Иван Иванович"
+            required
+          />
+        </label>
+        <label class="field minimal">
+          <span class="label minimal">Телефон</span>
+          <input
+            id="phoneInput"
+            name="phone"
+            inputmode="tel"
+            autocomplete="tel"
+            placeholder="Например: +7 999 123-45-67"
+            required
+          />
+        </label>
+        <label class="field minimal">
+          <span class="label minimal">Ссылка на резюме</span>
+          <input
+            id="resumeUrlInput"
+            name="resumeUrl"
+            inputmode="url"
+            autocomplete="url"
+            placeholder="Например: https://hh.ru/resume/..."
+          />
+        </label>
+        <button id="submitBtn" class="btn" type="submit">Отправить</button>
+      </form>
+    </main>
+
+    <script src="./crm-config.js"></script>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

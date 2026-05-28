@@ -1,0 +1,8 @@
+{
+  "name": "pwa-fio-crm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

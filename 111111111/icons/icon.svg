@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810">
+        <animate
+          attributeName="stop-color"
+          values="#050810;#0a1020;#102824;#0a1a18;#050810"
+          dur="14s"
+          repeatCount="indefinite"
+        />
+      </stop>
+      <stop offset="45%" stop-color="#0a1020">
+        <animate
+          attributeName="stop-color"
+          values="#0a1020;#121a2e;#0a1a18;#102824;#0a1020"
+          dur="14s"
+          repeatCount="indefinite"
+        />
+      </stop>
+      <stop offset="100%" stop-color="#102824">
+        <animate
+          attributeName="stop-color"
+          values="#102824;#061210;#0a1020;#121a2e;#102824"
+          dur="14s"
+          repeatCount="indefinite"
+        />
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="140" fill="rgba(255,255,255,0.92)" />
+</svg>
